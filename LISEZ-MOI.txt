@@ -1,0 +1,38 @@
+PORTFOLIO WEB — KIT DE DÉMONSTRATION
+====================================
+
+CONTENU
+- index.html : page d'accueil du portfolio
+- restaurant/index.html : maquette fictive de restaurant
+- salon/index.html : maquette fictive de salon de coiffure
+- artisan/index.html : maquette fictive d'entreprise artisanale
+- Chaque démonstration contient des prestations, exemples de tarifs et informations pratiques fictifs.
+- assets/styles.css : styles partagés
+- assets/script.js : menu mobile et année automatique
+
+OUVRIR LE SITE SUR WINDOWS
+1. Décompresse le fichier ZIP dans un dossier de ton choix.
+2. Ouvre le dossier portfolio_web_demo.
+3. Double-clique sur index.html.
+4. Le site s'ouvre dans ton navigateur.
+5. Clique sur les cartes pour visiter les trois démonstrations.
+
+MODIFIER LE SITE
+- Ouvre les fichiers .html dans Notepad++.
+- Modifie les textes entre les balises, par exemple <h1>...</h1> ou <p>...</p>.
+- Le fichier de style commun est assets/styles.css.
+- Garde la structure des dossiers : les pages utilisent ../assets/styles.css.
+
+À SAVOIR
+- Les trois entreprises sont entièrement fictives.
+- Les adresses, horaires, services, menus, prestations et tarifs sont des exemples inventés. Les prix ne sont ni des devis ni des offres commerciales.
+- La page d'accueil utilise novaweb.fr.contact@gmail.com. Vérifie que cette adresse t'appartient et que tu souhaites la rendre publique avant de publier le site. Les adresses contact@example.com des maquettes fictives sont volontairement conservées.
+- Les boutons de contact ne constituent pas un système de réservation ni un formulaire relié à un serveur.
+- N'ajoute pas les coordonnées ou les images d'une vraie entreprise sans son accord.
+- Présente ces pages comme des projets d'entraînement, pas comme des travaux déjà réalisés pour des clients.
+
+TECHNIQUE
+- HTML, CSS et JavaScript simples.
+- Aucun framework, aucune bibliothèque externe, aucun outil de compilation.
+- Fonctionne en ouvrant les fichiers localement dans un navigateur moderne.
+- Mise en page responsive pour ordinateur et mobile.
